@@ -163,18 +163,18 @@ type repository struct {
 	FullName      string `json:"full_name"`
 	Name          string `json:"name"`
 	Description   string `json:"description"`
-	Stars         int    `json:"stargazers_count"`
 	DefaultBranch string `json:"default_branch"`
 	HtmlUrl       string `json:"html_url"`
 	PushedAt      string `json:"pushed_at"`
 	CreatedAt     string `json:"created_at"`
-	Fork          bool   `json:"fork"`
-	Forks         int    `json:"forks_count"`
-	Archived      bool   `json:"archived"`
 	Homepage      string `json:"homepage"`
 	Owner         struct {
 		Login string `json:"login"`
 	} `json:"owner"`
+	Stars    int  `json:"stargazers_count"`
+	Forks    int  `json:"forks_count"`
+	Fork     bool `json:"fork"`
+	Archived bool `json:"archived"`
 }
 
 type fabric struct {
